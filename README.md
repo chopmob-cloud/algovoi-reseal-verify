@@ -59,3 +59,11 @@ verified+anchored, `1` failed, `2` malformed/usage, `3` intact but self-asserted
 
 This package is Apache-2.0 (see LICENSE / NOTICE). It depends only on permissive
 open-source libraries, attributed in THIRD_PARTY_NOTICES.md.
+
+## Related
+
+<!-- related:begin -->
+- [`algovoi-substrate-pqc`](https://github.com/chopmob-cloud/algovoi-substrate-pqc): the substrate-author layer for JCS plus PQC integration
+- [`algovoi-audit-verifier`](https://github.com/chopmob-cloud/algovoi-audit-verifier): the standalone audit-bundle verifier behind verify.algovoi.co.uk
+- [`algovoi-verify-it-yourself`](https://github.com/chopmob-cloud/algovoi-verify-it-yourself): the offline trust test that uses no AlgoVoi code
+<!-- related:end -->
