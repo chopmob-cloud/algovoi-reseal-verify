@@ -63,7 +63,14 @@ open-source libraries, attributed in THIRD_PARTY_NOTICES.md.
 ## Related
 
 <!-- related:begin -->
+Part of the AlgoVoi **security** category — [browse the security category](https://github.com/chopmob-cloud?tab=repositories&q=topic%3Asecurity).
+
 - [`algovoi-substrate-pqc`](https://github.com/chopmob-cloud/algovoi-substrate-pqc): the substrate-author layer for JCS plus PQC integration
 - [`algovoi-audit-verifier`](https://github.com/chopmob-cloud/algovoi-audit-verifier): the standalone audit-bundle verifier behind verify.algovoi.co.uk
 - [`algovoi-verify-it-yourself`](https://github.com/chopmob-cloud/algovoi-verify-it-yourself): the offline trust test that uses no AlgoVoi code
+- [`algovoi-advisories`](https://github.com/chopmob-cloud/algovoi-advisories): Public security advisories for AlgoVoi software and services
+- [`algovoi-agent-guard`](https://github.com/chopmob-cloud/algovoi-agent-guard): The budget your agent can't raise: human-signed spend mandates with offline-verifiable receipts
+- [`algovoi-agent-guard-ts`](https://github.com/chopmob-cloud/algovoi-agent-guard-ts): The budget your agent can't raise - human-signed spend mandates with offline-verifiable receipts
+- [`algovoi-agent-trust-bench`](https://github.com/chopmob-cloud/algovoi-agent-trust-bench): Open agentic payment security test suite for x402 agents
+- [`algovoi-atb`](https://github.com/chopmob-cloud/algovoi-atb): AlgoVoi Agent Trust Bench client — run your AI agent through 166 adversarial x402 payment profiles and earn…
 <!-- related:end -->
